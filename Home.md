@@ -18,6 +18,8 @@ _Below you will find guides to each JSON file to help you set up the mod on your
 
 ### Under the hood
 
+_Some attempted explanations at how loot rolls are evaluated, how events are evaluated, and just about stuff that makes the mod work the way it does._
+
 [Loot mechanics]()
 
 [Event mechanics]()
