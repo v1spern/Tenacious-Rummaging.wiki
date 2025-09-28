@@ -8,6 +8,8 @@ Here you can find guidance on how to set up the mod, with explanations of all th
 
 [Installation instructions](https://github.com/v1spern/Tenacious-Rummaging/wiki/)
 
+[Adding Nodes (Using the AdminStone)](https://github.com/v1spern/Tenacious-Rummaging/wiki/Adding-Nodes-(AdminStone))
+
 ### Configuration Files
 
 _Below you will find guides to each JSON file to help you set up the mod on your own server._
