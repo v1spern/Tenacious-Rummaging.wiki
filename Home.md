@@ -4,4 +4,5 @@ Here you can find guidance on how to set up the mod, with explanations of all th
 
 ## Table of contents
 **JSON Files**
+
 [LootSettings.json](https://github.com/v1spern/Tenacious-Rummaging/wiki/LootSettings.json)
