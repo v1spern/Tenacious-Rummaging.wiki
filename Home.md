@@ -8,7 +8,7 @@ Here you can find guidance on how to set up the mod, with explanations of all th
 
 [Installation instructions](https://github.com/v1spern/Tenacious-Rummaging/wiki/)
 
-### JSON Files
+### Configuration Files
 
 _Below you will find guides to each JSON file to help you set up the mod on your own server._
 
