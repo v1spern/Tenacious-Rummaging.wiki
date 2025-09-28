@@ -12,6 +12,8 @@ _Below you will find guides to each JSON file to help you set up the mod on your
 
 [LootGroups.json](https://github.com/v1spern/Tenacious-Rummaging/wiki/LootGroups.json)
 
+[SearchableNodes.json](https://github.com/v1spern/Tenacious-Rummaging/wiki/SearchableNodes.json)
+
 ### Under the hood
 
 [Loot mechanics]()
