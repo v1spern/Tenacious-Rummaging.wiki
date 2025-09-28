@@ -14,6 +14,8 @@ _Below you will find guides to each JSON file to help you set up the mod on your
 
 [SearchableNodes.json](https://github.com/v1spern/Tenacious-Rummaging/wiki/SearchableNodes.json)
 
+[Cooldowns.json](https://github.com/v1spern/Tenacious-Rummaging/wiki/Cooldowns.json)
+
 ### Under the hood
 
 [Loot mechanics]()
