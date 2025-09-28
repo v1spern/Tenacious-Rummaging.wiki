@@ -2,6 +2,8 @@
 
 [Installation Instructions](https://github.com/v1spern/Tenacious-Rummaging/wiki/Installation-instructions)
 
+[Adding Nodes (Using the AdminStone)](https://github.com/v1spern/Tenacious-Rummaging/wiki/Adding-Nodes-(AdminStone))
+
 **Configuration files**
 
 [LootSettings.json](https://github.com/v1spern/Tenacious-Rummaging/wiki/LootSettings.json)
