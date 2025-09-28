@@ -1,9 +1,9 @@
 # Introduction
 This config file has two parts;
 
-"Categories" - here you'll configure settings for each loot category. By default, the mod generates a "general" and a "misc" category.
+**"Categories"** - here you'll configure settings for each loot category. By default, the mod generates a "general" and a "misc" category.
 
-Settings - at the very bottom of the file, you'll find the global settings for the mod.
+**Settings** - at the very bottom of the file, you'll find the global settings for the mod.
 
 ## Disclaimer
 Always validate your JSON files after saving. Malformed JSON will make the mod stumble on loading, and shit will not work. Use an IDE, like VCScode, with a built in JSON validator when editing, or use an online JSON validator if that's your jam.
