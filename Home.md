@@ -4,6 +4,10 @@ Here you can find guidance on how to set up the mod, with explanations of all th
 
 ## Table of contents
 
+### Installation
+
+[Installation instruction](https://github.com/v1spern/Tenacious-Rummaging/wiki/)
+
 ### JSON Files
 
 _Below you will find guides to each JSON file to help you set up the mod on your own server._
@@ -20,6 +24,4 @@ _Below you will find guides to each JSON file to help you set up the mod on your
 
 _Some attempted explanations at how loot rolls are evaluated, how events are evaluated, and just about stuff that makes the mod work the way it does._
 
-[Loot mechanics]()
-
-[Event mechanics]()
+[Rummage Mechanics](https://github.com/v1spern/Tenacious-Rummaging/wiki/Rummaging-Mechanics)
