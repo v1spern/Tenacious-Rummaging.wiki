@@ -1,3 +1,4 @@
 **Configuration files**
 
 [LootSettings.json](https://github.com/v1spern/Tenacious-Rummaging/wiki/LootSettings.json)
+[LootGroups.json](https://github.com/v1spern/Tenacious-Rummaging/wiki/LootGroups.json)
