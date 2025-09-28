@@ -6,3 +6,5 @@ Here you can find guidance on how to set up the mod, with explanations of all th
 **JSON Files**
 
 [LootSettings.json](https://github.com/v1spern/Tenacious-Rummaging/wiki/LootSettings.json)
+
+[LootGroups.json](https://github.com/v1spern/Tenacious-Rummaging/wiki/LootGroups.json)
