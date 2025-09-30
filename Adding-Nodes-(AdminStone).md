@@ -53,6 +53,22 @@ All objects with that ClassName become searchable.
 
 The server records the building and a furniture token (derived from your local position/selection). Clients will only see the search prompt near that furniture spot, but across all buildings of the same type.
 
+## _Worth noting_
+
+###### Regarding Class-wide Nodes vs. Static Nodes
+
+When a node has been added to `SearchableNodes.json" twice, once as a Class-wide Node and once as a Static Node, the resolver works it out in this order when a Player is rummaging:
+
+1. Exact static match (same model key + same quantized coordinates-token for that object); it returns the Static Node.
+
+2. Near static match (any Static Node for that model within a radius of 1.0m of the object’s position); it return the Static Node.
+
+3. Class-wide match (an entry with `"IsClassWide": 1` in `SearchableNodes.json` for that model); is only used if no static matched.
+
+So, after all that, if both a Static Node and a Class-wide node exist for the same object, the Static Node is selected.
+
+**This means that if you have a node added as a Class-wide Node, and you later add an object of the same class as a Static Node, the Static Node can have it's own loot category and settings without disturbing the rest of the object class, and they can all exist at the same time.** :)
+
 ---
 
 When you're done adding nodes, you should go configure their loot categories and other settings in [LootSettings.json](https://github.com/v1spern/Tenacious-Rummaging/wiki/LootSettings.json), set the lootgroup and a comment on the nodes in [SearchableNodes.json](https://github.com/v1spern/Tenacious-Rummaging/wiki/SearchableNodes.json), and define the actual loot tables in [LootGroups.json](https://github.com/v1spern/Tenacious-Rummaging/wiki/LootGroups.json).
