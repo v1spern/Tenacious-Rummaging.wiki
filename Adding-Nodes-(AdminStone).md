@@ -57,7 +57,7 @@ The server records the building and a furniture token (derived from your local p
 
 ###### Regarding Class-wide Nodes vs. Static Nodes
 
-When a node has been added to `SearchableNodes.json" twice, once as a Class-wide Node and once as a Static Node, the resolver works it out in this order when a Player is rummaging:
+When a node has been added to `SearchableNodes.json` twice, once as a Class-wide Node and once as a Static Node, the resolver works it out in this order when a Player is rummaging:
 
 1. Exact static match (same model key + same quantized coordinates-token for that object); it returns the Static Node.
 
