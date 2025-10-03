@@ -66,16 +66,16 @@ Default file / example file:
 
 ### Category Loot Table
 
-"type" -> The programmatical name of the item. Reference the [official types.xml](https://github.com/BohemiaInteractive/DayZ-Central-Economy/blob/master/dayzOffline.chernarusplus/db/types.xml) for the correct item names. A typo here will not break the mod, but the item will never spawn.
+"**type**" -> The programmatical name of the item. Reference the [official types.xml](https://github.com/BohemiaInteractive/DayZ-Central-Economy/blob/master/dayzOffline.chernarusplus/db/types.xml) for the correct item names. A typo here will not break the mod, but the item will never spawn.
 
-"weight" -> This value tells the internal roll engine how high this item should be considered when choosing an item to spawn on a rummage success. Accepts values 0 to 100, where a 0 will never get chosen and a 100 will always get chosen.
+"**weight**" -> This value tells the internal roll engine how high this item should be considered when choosing an item to spawn on a rummage success. Accepts values 0 to 100, where a 0 will never get chosen and a 100 will always get chosen.
 
-"MinHealth" -> This value controls which condition the item spawns in, setting a minimum health value for the item to have when it spawns.
+"**MinHealth**" -> This value controls which condition the item spawns in, setting a minimum health value for the item to have when it spawns.
 
-"MaxHealth" -> This value controls which condition the item spawns in, setting a maximum health value for the item to have when it spawns.
+"**MaxHealth**" -> This value controls which condition the item spawns in, setting a maximum health value for the item to have when it spawns.
 
 
-**PS**: _Here's a short guide:_
+**PS**: `Here's a short guide:`
 ```
 Pristine: 70 - 100, 
 Damaged: 30 - 50, 
@@ -87,12 +87,13 @@ Ruined: 0.
 
 "**MaxQuantity**" -> This value is for controlling the maximum amount of an item's internal store it can spawn with.
 
+**PS:**
 ```
-Note:
 You need to look up the correct Min/Max Quantity for the item you're configuring this loot table entry for. 
 For example, the Vitamin Bottle has a maximum quantity of 50, and should not be configured with a MaxQuantity above that number.
 The default value here is "-1", which is the value that should be set for any item without an internal store, like for example a Shovel.
 ```
+
 ## Advanced Settings #1 - Attachments (optional)
 Config example:
 ```
