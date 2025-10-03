@@ -118,4 +118,4 @@ To use `type_range`, simply replace the standard `"type": "item"` with `"type_ra
 
 ## Additional information
 
-If you wonder how the actual spawning mechanics work, there is a dedicated wiki page for that.
+If you wonder how the actual spawning mechanics work, there is a [dedicated wiki page](https://github.com/v1spern/Tenacious-Rummaging/wiki/Rummaging-Mechanics) for that. 
