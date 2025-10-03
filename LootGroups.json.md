@@ -74,8 +74,9 @@ Default file / example file:
 
 "MaxHealth" -> This value controls which condition the item spawns in, setting a maximum health value for the item to have when it spawns.
 
+
+_**PS**: Here's a short guide: _
 ```
-Note: Here's a short guide: 
 Pristine: 70 - 100, 
 Damaged: 30 - 50, 
 Badly Damaged: 1 - 30, 
