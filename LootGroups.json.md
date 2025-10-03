@@ -82,9 +82,9 @@ Badly Damaged: 1 - 30,
 Ruined: 0.
 ```
 
-"MinQuantity" -> This value is for controlling the minimum amount of an item's internal store it can spawn with. 
+"**MinQuantity**" -> This value is for controlling the minimum amount of an item's internal store it can spawn with. 
 
-"MaxQuantity" -> This value is for controlling the maximum amount of an item's internal store it can spawn with.
+"**MaxQuantity**" -> This value is for controlling the maximum amount of an item's internal store it can spawn with.
 
 ```
 Note:
@@ -92,6 +92,29 @@ You need to look up the correct Min/Max Quantity for the item you're configuring
 For example, the Vitamin Bottle has a maximum quantity of 50, and should not be configured with a MaxQuantity above that number.
 The default value here is "-1", which is the value that should be set for any item without an internal store, like for example a Shovel.
 ```
+## Advanced Settings #1 - Attachments (optional)
+Config example:
+```
+{ "type": "Ruger1022", "weight": 20, "MinHealth": 0.35, "MaxHealth": 0.85, "MinQuantity": -1, "MaxQuantity": -1, "Attachments": [ "Mag_Ruger1022_15Rnd", "SportingOptic" ], "AttachCountMin": 0, "AttachCountMax": 2 },
+```
+The first optional configuration option we have are item-attachments. If you want to spawn, for example, a weapon with attachments, you can add three additional fields to your `type` row, at the end of the line as shown in the example above.
+
+"**Attachments**" -> This is an array, written as `"Attachments: [ "item", "item-2", "item-3" ]"`
+
+"**MinQuantity**" -> Defines the minimum amount of attachments to spawn with the item.
+
+"**MinQuantity**" -> Defines the maximum amount of attachments to spawn with the item.
+
+**PS**: If you add multiple magazines, scopes, or other items that competes for the same slot on the main item, the first item that is chosen by the random roll is chosen to spawn.
+
+## Advanced Settings #2 - Type Ranges (optional)
+Config example:
+```
+{ "type_range": ["SodaCan_Cola","SodaCan_Fronta","SodaCan_Kvass","SodaCan_Pipsi","SodaCan_Spite"], "weight": 20, "MinHealth": 0.20, "MaxHealth": 0.90, "MinQuantity": -1, "MaxQuantity": -1 }
+```
+`type_range` is a handy feature that replaces the `type` single-item option with an array option. A useful scenario to use `type_range` is when you want to spawn an item that has many variations (like a t-shirt, or a drink like in the example above), but don't want these items to take up a large amount of Weight in your weightingpool. 
+
+To use `type_range`, simply replace the standard `"type": "item"` with `"type_range": ["item-1,", "item-2", "item-3"]` and you're good to go. 
 
 ## Additional information
 
