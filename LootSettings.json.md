@@ -10,7 +10,7 @@ Always validate your JSON files after saving. Malformed JSON will make the mod s
 
 **Don't come running for help before you've made absolutely sure your JSON is valid.**
 
-If your server produces a crash_*.log on start-up, which has a `[::JsonLoadFile] :: [ERROR] :: Cannot load data from "$profile:TenaciousRummaging/SearchableNodes.json":` line - **your JSON is not valid!**
+If your server produces a crash_*.log on start-up, which has a `[::JsonLoadFile] :: [ERROR] :: Cannot load data from "$profile:TenaciousRummaging/<configFile>.json":` line - **your JSON is not valid!**
 
 # Categories
 Example, default config:
