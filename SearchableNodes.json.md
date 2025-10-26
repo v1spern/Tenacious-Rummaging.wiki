@@ -22,7 +22,8 @@ Once you add a node, an entry in the SearchableNodes.json will look like this:
         "ModelName": "garbage_pile1",
         "Position": "<0.000000, 0.000000, 0.000000>",
         "LootGroup": "garbage",
-        "Comment": "This is a common garbage pile"
+        "Comment": "This is a common garbage pile",
+	"PromptText": "Get your hands dirty in the garbage pile"
     }
 ```
 
@@ -38,6 +39,8 @@ You, as an admin, should probably just let the AdminStone handle this field, alt
 "**LootGroup**" -> Contains the name of the loot group that should have it's loot spawn when this node is rummaged. Must exists in [LootGroups.json](https://github.com/v1spern/Tenacious-Rummaging/wiki/LootGroups.json) to work!
 
 "**Comment**" -> The Comment-field is intentionally left blank, and is there to allow admins to store a comment on the node. (Myself I find it useful to describe the node so it's easier to remember wth the node is).
+
+"**PromptText**" -> This is the text that shows up when a player aims at a node to rummage in. If nothing is specified here, the prompt resolve will fall back to the Group setting first, and then to the Default setting. This string has a cap of 56 letters - anything more than that will be cut off.
 
 ## Examples
 
