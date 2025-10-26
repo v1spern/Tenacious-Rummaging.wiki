@@ -17,3 +17,5 @@
 **Under the hood**
 
 [Rummaging Mechanics](https://github.com/v1spern/Tenacious-Rummaging/wiki/Rummaging-Mechanics)
+
+[Prompt Text Resolving](https://github.com/v1spern/Tenacious-Rummaging/wiki/Prompt-Text-resolving)
