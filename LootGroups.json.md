@@ -16,6 +16,7 @@ Default file / example file:
 	"groups": {
 		"general": {
 			"chance": 0.70,
+                        "promptText": "Rummage in this general loot",
 			"minItems": 1,
 			"maxItems": 2,
   			"cooldownMessage": [
@@ -57,6 +58,8 @@ Default file / example file:
 ### Loot group parameters
 
 "**chance**" -> This value controls the chance of a loot success when the player is rummaging. Accepted values are 0.00 to 1.00 (read this as 0% to 100%).
+
+"**promptText**" -> This is the text that shows up when a player aims at a node to rummage in. If no other prompt text is specified on Node level, this text will be what's shown. If you leave this empty, it will fall back to the default prompt text set in LootSettings.json. This string has a cap of 56 letters - anything more than that will be cut off.
 
 "**minItems**" -> The minimum amount of items to spawn on a loot success. This can actually be set to 0, to have a success spawn no loot (if you're evil).
 
