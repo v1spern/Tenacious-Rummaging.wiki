@@ -2,9 +2,9 @@
 Just a short note on how the resolving of the Prompt Text works;
 
 The logic priority is like this:
-1. Node (SearchableNodes.json, "PromptText") 
-2. Group (LootGroups.json, "promptText") 
-3. Global Default (LootSettings.json, "DefaultPromptText") 
+1. Node (SearchableNodes.json, "`PromptText`") 
+2. Group (LootGroups.json, "`promptText`") 
+3. Global Default (LootSettings.json, "`DefaultPromptText`") 
 4. Hardcoded Fallback (un-editable, in the sourcecode)
 
 That means, in simple terms, that:
