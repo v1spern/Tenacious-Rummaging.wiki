@@ -173,7 +173,7 @@ Example, default settings:
     "DebugMode": 0,
     "EnableCsvLogging": 0,
 	"Notifications": {
-        "Enabled": 1,
+        "Enabled": true,
         "DurationSeconds": 5.0,
         "EnableToastIcon": 1
     }
@@ -194,7 +194,7 @@ Example, default settings:
 
 "**Notifications**" -> This is an array-key for settings regarding the notification system
 
-"**Enabled**" -> 0 or 1. Whether the notification system should be enabled or not. It's enabled (1) by default. If you disable it (0), messages from the mod appears in the game's chat message box, at the lower left of the screen.
+"**Enabled**" -> `true` or `false`. Whether the notification system should be enabled or not. It's enabled (1) by default. If you disable it (0), messages from the mod appears in the game's chat message box, at the lower left of the screen.
 
 "**DurationSeconds"** -> 0.5 to 15.0. This controls how many seconds the notifications should be visible for on the player's screen. If you set it below 0.5 or above 15, the mod will automatically adjust it back to the default (5.0).
 
