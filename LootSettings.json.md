@@ -169,8 +169,14 @@ Example, default settings:
     "DefaultCooldownTime": 1800.0,
     "CooldownScope": "Global",
     "DefaultGroup": "general",
+    "DefaultPromptText": "Rummage here for loot",
     "DebugMode": 0,
-    "EnableCsvLogging": 0
+    "EnableCsvLogging": 0,
+	"Notifications": {
+        "Enabled": 1,
+        "DurationSeconds": 5.0,
+        "EnableToastIcon": 1
+    }
 ```
 "**DefaultCooldownTime**" -> This value sets the default cooldown time of nodes if nodes don't have a cooldown value configured. Numeric value, in seconds. The default is 1800, which equates to 30 minutes.
 
@@ -180,6 +186,16 @@ Example, default settings:
 
 "**DefaultGroup**" -> This controls the default loot category of new nodes when adding searchable nodes.
 
+"**DefaultPromptText**" -> This is the default text that shows up when a player aims at a node to rummage in. If no other prompt text is specified on either Group level or Node level, this text will be what's shown. If this field is empty, we have a hard fallback in the mod's code that shows the same text as specified in the example ("Rummage here for loot"). This string has a cap of 56 letters - anything more than that will be cut off.
+
 "**DebugMode**" -> 0 or 1. If set to 1, the mod will output debug logging to the server's Script log. **WARNING**: This will create a LOT of log entries, and should not be left on for regular operation.
 
 "**EnableCsvLogging**" -> 0 or 1. If set to 1, the mod will write another PlayerSearches log file in $profile:/TenaciousRummaging/Logs/ with CSV formatting. The regular PlayerSearches.log is always written.
+
+"**Notifications**" -> This is an array-key for settings regarding the notification system
+
+"**Enabled**" -> 0 or 1. Whether the notification system should be enabled or not. It's enabled (1) by default. If you disable it (0), messages from the mod appears in the game's chat message box, at the lower left of the screen.
+
+"**DurationSeconds"** -> 0.5 to 15.0. This controls how many seconds the notifications should be visible for on the player's screen. If you set it below 0.5 or above 15, the mod will automatically adjust it back to the default (5.0).
+
+"**EnableToastIcon"** -> 0 or 1. This setting either enables or disables the "TR"-icon next to the messages from the mod. The default is 1. If you set it to 0, the icon will disappear.
