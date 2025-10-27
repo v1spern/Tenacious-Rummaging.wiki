@@ -170,6 +170,7 @@ Example, default settings:
     "CooldownScope": "Global",
     "DefaultGroup": "general",
     "DefaultPromptText": "Rummage here for loot",
+    "NothingFoundText": "You found nothing.",
     "DebugMode": 0,
     "EnableCsvLogging": 0,
 	"Notifications": {
@@ -187,6 +188,8 @@ Example, default settings:
 "**DefaultGroup**" -> This controls the default loot category of new nodes when adding searchable nodes.
 
 "**DefaultPromptText**" -> This is the default text that shows up when a player aims at a node to rummage in. If no other prompt text is specified on either Group level or Node level, this text will be what's shown. If this field is empty, we have a hard fallback in the mod's code that shows the same text as specified in the example ("Rummage here for loot"). This string has a cap of 56 letters - anything more than that will be cut off.
+
+"**NothingFoundText**" -> This is the text that shows up when a player rummages and finds nothing. Falls back to a hardcoded "You find nothing." string if it's left empty or missing from the LootSettings.json config.
 
 "**DebugMode**" -> 0 or 1. If set to 1, the mod will output debug logging to the server's Script log. **WARNING**: This will create a LOT of log entries, and should not be left on for regular operation.
 
