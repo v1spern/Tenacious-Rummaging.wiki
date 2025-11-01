@@ -18,12 +18,12 @@ Example, default config:
     "Categories": {
         "general": {
             "CooldownTime": 1800.0,
-            "HazardChance": 0.20,
+            "HazardChance": 20,
             "GloveDamageMin": 5,
             "GloveDamageMax": 15,
             "Events": {
                 "ZombieSpawn": {
-                    "Chance": 0.0,
+                    "Chance": 0,
                     "CountMin": 1,
                     "CountMax": 2,
                     "SpawnRadius": 12.0,
@@ -33,31 +33,31 @@ Example, default config:
                     "FlavorText": "Your rummaging makes a lot of noise and draws immediate attention from nearby infected!"
                 },
                 "Smoke": {
-                    "Chance": 0.0,
+                    "Chance": 0,
                     "Classname": "M18SmokeGrenade_Red",
                     "FuseSeconds": 1.0,
                     "FlavorText": "You jostle the stash and a smoke grenade hisses, flooding the area."
                 },
                 "Gas": {
-                    "Chance": 0.0,
+                    "Chance": 0,
                     "Classname": "Grenade_ChemGas",
                     "FuseSeconds": 1.0,
                     "FlavorText": "You disturb the cache and a toxic canister pops, releasing choking gas."
                 },
                 "KnockOut": {
-                    "Chance": 0.0,
+                    "Chance": 0,
                     "DurationSeconds": 12.0,
                     "HealthDamage": 0.0,
                     "FlavorText": "A heavy hit staggers you and you collapse unconscious."
                 },
                 "Shock": {
-                    "Chance": 0.0,
+                    "Chance": 0,
                     "ShockAmount": 50.0,
                     "HealthDamage": 0.0,
                     "FlavorText": "A surge of electricity tears through you. Your muscles seize!"
                 },
                 "SirenAlarm": {
-                    "Chance": 0.0,
+                    "Chance": 0,
                     "FlavorText": "An air-raid siren blares across the area!"
                 }
             }
@@ -69,8 +69,8 @@ The first field after "Categories" is the loot category name, which is fully cus
 
 "**CooldownTime**" -> The cooldown, in seconds, any node with this Loot Category mapped to it will have.
 
-"**HazardChance**" -> This value controls, in values 0.00 to 1.00 (read this as 0% to 100%), how big the chance of a player cutting themselves 
-is while rummaging for loot. The default is 0.20. If the players are not wearing gloves, they will get a wound and start bleeding. If they are wearing gloves, the next two parameters comes into play and they will take a random amount of damage defined by the range in the Glove Damage parameters (below).
+"**HazardChance**" -> This value controls, in values 0 to 100 (read this as 0% to 100%), how big the chance of a player cutting themselves 
+is while rummaging for loot. The default is 20. If the players are not wearing gloves, they will get a wound and start bleeding. If they are wearing gloves, the next two parameters comes into play and they will take a random amount of damage defined by the range in the Glove Damage parameters (below).
 
 "**GloveDamageMin**" -> This value controls the minimum how much damage the player's gloves will sustain if the above Hazard Chance triggers. Default is 5.
 
@@ -83,7 +83,7 @@ is while rummaging for loot. The default is 0.20. If the players are not wearing
 **PPS**: Due to the nature of how this mod spawns zombies (randomly, in a radius), they can sometimes spawn inside 3D assets (like houses), which means they can get stuck. I didn't figure out how to solve this, so if you know a solid method for it please let me know. Thanks!
 
 ### ZombieSpawn
-"**Chance**" -> This value controls the chance of this event triggering. Accepted values are 0.00 to 1.00 (read this as 0% to 100%).
+"**Chance**" -> This value controls the chance of this event triggering. Accepted values are 0 to 100 (read this as 0% to 100%).
 
 "**CountMin**" -> The minimum amount of zombies to spawn if the event triggers. Default is 1.
 
@@ -111,7 +111,7 @@ You can find eligible zombie types in the game files, or on the official [DayZ G
 
 This event spawns a smoke grenade on the node that's been searched. The mechanics behind it is that a smoke grenade is spawned, and then a second later the pin is pulled and the smoke starts flowing.
 
-"**Chance**" -> This value controls the chance of this event triggering. Accepted values are 0.00 to 1.00 (read this as 0% to 100%).
+"**Chance**" -> This value controls the chance of this event triggering. Accepted values are 0 to 100 (read this as 0% to 100%).
 
 "**Classname**" -> This value controls which grenade is spawned by the event. The default is "M18SmokeGrenade_Red", which can be changed for any type of grenade that requires a pin to be pulled. You can configure this event to have smoke grenades with other colors, or frag grenades (if you want to kill your players).
 
@@ -123,7 +123,7 @@ This event spawns a smoke grenade on the node that's been searched. The mechanic
 
 This events spawns a PO-X Vial on the node that's been searched, which immediately shatters and releases its gas. The mechanics behind it is that the PO-X vial is spawned and then immediately set to Ruined state, causing it to break. 
 
-"**Chance**" -> This value controls the chance of this event triggering. Accepted values are 0.00 to 1.00 (read this as 0% to 100%).
+"**Chance**" -> This value controls the chance of this event triggering. Accepted values are 0 to 100 (read this as 0% to 100%).
 
 "**Classname**" -> This value controls which grenade is spawned by the event. The default is "Grenade_ChemGas", which can be changed for any type of item that explodes on damage. You can configure this event to spawn other items that behave like vials.
 
@@ -135,7 +135,7 @@ This events spawns a PO-X Vial on the node that's been searched, which immediate
 
 This event knocks the player out cold for the configured duration. Damage can also be applied.
 
-"**Chance**" -> This value controls the chance of this event triggering. Accepted values are 0.00 to 1.00 (read this as 0% to 100%).
+"**Chance**" -> This value controls the chance of this event triggering. Accepted values are 0 to 100 (read this as 0% to 100%).
 
 "**DurationSeconds**" -> This value controls how long the player should remain unconscious in seconds. Default is "12.0".
 
@@ -147,7 +147,7 @@ This event knocks the player out cold for the configured duration. Damage can al
 
 This event shocks the players for the configured amount of shock damage. Damage can also applied.
 
-"**Chance**" -> This value controls the chance of this event triggering. Accepted values are 0.00 to 1.00 (read this as 0% to 100%).
+"**Chance**" -> This value controls the chance of this event triggering. Accepted values are 0 to 100 (read this as 0% to 100%).
 
 "**ShockAmount**" -> This value controls how much shock damage the player will get when the event triggers. Default is "50.0". A player goes unconscious at around 80 shock damage.
 
@@ -159,7 +159,7 @@ This event shocks the players for the configured amount of shock damage. Damage 
 
 This event triggers a loud air-raid style alarm siren that is audible for up 1500 meters around.
 
-"**Chance**" -> This value controls the chance of this event triggering. Accepted values are 0.00 to 1.00 (read this as 0% to 100%).
+"**Chance**" -> This value controls the chance of this event triggering. Accepted values are 0 to 100 (read this as 0% to 100%).
 
 **"FlavorText**" -> This field controls the text that is displayed in the game chat if the event triggers. You can write whatever you want here, or leave it empty. If its left empty (written like `""`), the default fallback flavor text will be played. If you want no message to be displayed, insert an empty space inside the quotes like this: `" "`
 
@@ -203,7 +203,8 @@ Example, default settings:
 
 "**HazardNoGlovesText**" -> This is the text that shows up when a player triggers the Hazard Chance while not wearing gloves for protection.
 
-"**DebugMode**" -> 0 or 1. If set to 1, the mod will output debug logging to the server's Script log. **WARNING**: This will create a LOT of log entries, and should not be left on for regular operation.
+"**DebugMode**" -> 0 or 1. If set to 1, the mod will output debug logging to the server's Script log. 
+### **WARNING**: DebugMode will create a LOT of log entries in your server's Script Log, and should not be left Enabled for regular operation.
 
 "**EnableCsvLogging**" -> 0 or 1. If set to 1, the mod will write another PlayerSearches log file in $profile:/TenaciousRummaging/Logs/ with CSV formatting. The regular PlayerSearches.log is always written.
 
